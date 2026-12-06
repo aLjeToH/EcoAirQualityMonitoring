@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet6" targetNamespace="http://tempuri.org/DataSet6.xsd" xmlns:mstns="http://tempuri.org/DataSet6.xsd" xmlns="http://tempuri.org/DataSet6.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="ConnectionString (Settings)" PropertyReference="ApplicationSettings.ProjectDB.Properties.Settings.GlobalReference.Default.ConnectionString" Provider="System.Data.Odbc" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="carbon_monoxide_countTableAdapter" GeneratorDataComponentClassName="carbon_monoxide_countTableAdapter" Name="carbon_monoxide_count" UserDataComponentName="carbon_monoxide_countTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="ConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT "Категорія", "Кількість" FROM "public"."carbon_monoxide_count"</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Категорія" DataSetColumn="Категорія" />
+              <Mapping SourceColumn="Кількість" DataSetColumn="Кількість" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet6" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="DataSet6" msprop:Generator_DataSetName="DataSet6">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="carbon_monoxide_count" msprop:Generator_RowEvHandlerName="carbon_monoxide_countRowChangeEventHandler" msprop:Generator_RowDeletedName="carbon_monoxide_countRowDeleted" msprop:Generator_RowDeletingName="carbon_monoxide_countRowDeleting" msprop:Generator_RowEvArgName="carbon_monoxide_countRowChangeEvent" msprop:Generator_TablePropName="carbon_monoxide_count" msprop:Generator_RowChangedName="carbon_monoxide_countRowChanged" msprop:Generator_RowChangingName="carbon_monoxide_countRowChanging" msprop:Generator_TableClassName="carbon_monoxide_countDataTable" msprop:Generator_RowClassName="carbon_monoxide_countRow" msprop:Generator_TableVarName="tablecarbon_monoxide_count" msprop:Generator_UserTableName="carbon_monoxide_count">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Категорія" msprop:Generator_ColumnPropNameInRow="Категорія" msprop:Generator_ColumnPropNameInTable="КатегоріяColumn" msprop:Generator_ColumnVarNameInTable="columnКатегорія" msprop:Generator_UserColumnName="Категорія" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="127" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Кількість" msprop:Generator_ColumnPropNameInRow="Кількість" msprop:Generator_ColumnPropNameInTable="КількістьColumn" msprop:Generator_ColumnVarNameInTable="columnКількість" msprop:Generator_UserColumnName="Кількість" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
